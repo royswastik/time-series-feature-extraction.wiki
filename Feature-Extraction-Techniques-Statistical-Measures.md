@@ -1,0 +1,1 @@
+Statistical measures like mean, standard deviation, variance, etc. can be used as features when applied to raw time-series data or data in transformed space (eg. frequency domain data by applied Fast Fourier Transform(FFT) on time-series data).
